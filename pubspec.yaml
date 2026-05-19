@@ -1,0 +1,64 @@
+
+name: virtual_beats_app
+description: A health monitoring app with simulated data and features (No Firebase).
+publish_to: 'none' # Remove this line if you wish to publish to pub.dev
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # UI/UX & Styling
+  google_fonts: ^6.1.0 # For custom typography (Inter)
+  cupertino_icons: ^1.0.2 # Default Flutter icons
+  flutter_launcher_icons: ^0.13.1 # For app icons (you'll configure separately)
+
+  # Charts
+  fl_chart: ^0.65.0 # For line graphs
+
+  # Emergency & Location
+  url_launcher: ^6.2.2 # For making simulated phone calls
+  flutter_map: ^6.1.0 # For OpenStreetMap integration
+  latlong2: ^0.9.0 # For map coordinates
+
+  # File Handling
+  file_picker: ^6.1.1 # For medical report upload (simulated)
+
+  # Permissions (Conceptual for BLE/Location)
+  permission_handler: ^11.1.0 # For requesting permissions
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.1
+
+flutter:
+  uses-material-design: true
+  #assets:
+    # Add your image assets here, e.g.:
+    # - assets/images/water.png
+    # - assets/images/food.png
+    # - assets/images/workout.png
+    # - assets/images/sleep.png
+    # - assets/images/stress.png
+    # - assets/images/monday_summary.png
+    # - assets/images/tuesday_insights.png
+    # - assets/images/wednesday_progress.png
+    # - assets/images/thursday_recap.png
+    # - assets/images/placeholder.png # Generic placeholder if not using specific ones
+
+  fonts:
+    - family: Inter
+      fonts:
+        - asset: assets/fonts/Inter-Regular.ttf
+        - asset: assets/fonts/Inter-Medium.ttf
+          weight: 500
+        - asset: assets/fonts/Inter-SemiBold.ttf
+          weight: 600
+        - asset: assets/fonts/Inter-Bold.ttf
+          weight: 700
+
